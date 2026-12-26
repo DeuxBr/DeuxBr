@@ -23,7 +23,7 @@ serveurs Linux et je maintiens : un seul interlocuteur, du premier échange au d
 
 - **[BrCore](https://github.com/DeuxBr/BrCore)** · poste d'administration pour Windows : serveurs SSH rangés par client,
   tunnels, fichiers, Pterodactyl, Git et terminaux. C#, .NET 10, WPF. Gratuit,
-  [version 2.0.0 à télécharger](https://github.com/DeuxBr/BrCore/releases/latest).
+  [dernière version à télécharger](https://github.com/DeuxBr/BrCore/releases/latest).
 - **[Espace client](https://espace.deuxbr.fr)** · devis, suivi de projet et messagerie pour mes clients.
   React, TypeScript, Node.js, SQLite.
 - **[Moonelia](https://moonelia.fr)** · serveur Minecraft SMP dark fantasy : modération, mini-jeux et systèmes
